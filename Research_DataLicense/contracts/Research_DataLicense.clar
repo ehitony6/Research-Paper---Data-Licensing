@@ -275,7 +275,6 @@
     (ok true)
   )
 )
-
 (define-public (deactivate-paper (paper-id uint))
   (let
     (
