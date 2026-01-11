@@ -332,7 +332,6 @@
     (ok true)
   )
 )
-
 (define-public (submit-review 
   (paper-id uint)
   (rating uint)
