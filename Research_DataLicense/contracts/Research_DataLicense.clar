@@ -181,7 +181,6 @@
     (ok paper-id)
   )
 )
-
 (define-public (purchase-license 
   (paper-id uint)
   (duration uint)
