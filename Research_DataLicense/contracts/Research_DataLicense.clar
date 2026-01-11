@@ -256,7 +256,6 @@
     (ok license-id)
   )
 )
-
 (define-public (update-paper-price (paper-id uint) (new-price uint))
   (let
     (
