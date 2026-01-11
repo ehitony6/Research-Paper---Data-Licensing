@@ -364,7 +364,6 @@
 )
 
 ;; Admin functions
-
 (define-public (set-platform-fee (new-fee uint))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
