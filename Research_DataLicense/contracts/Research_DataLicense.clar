@@ -126,7 +126,6 @@
 )
 
 ;; Public functions
-
 (define-public (publish-paper 
   (title (string-ascii 256))
   (ipfs-hash (string-ascii 64))
