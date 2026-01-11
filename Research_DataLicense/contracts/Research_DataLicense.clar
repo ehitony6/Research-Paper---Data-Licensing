@@ -293,7 +293,6 @@
     (ok true)
   )
 )
-
 (define-public (add-citation (citing-paper-id uint) (cited-paper-id uint))
   (let
     (
